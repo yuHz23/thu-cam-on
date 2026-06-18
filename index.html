@@ -45,7 +45,7 @@
   .opened .hint{opacity:0;transition:opacity .3s;}
 
   /* mọi thứ căn theo TÂM khung này */
-  .scene{position:relative;width:min(94vw,620px);height:640px;}
+  .scene{position:relative;width:min(94vw,620px);height:560px;}
 
   /* ---------- phong bì ---------- */
   .envelope{
@@ -139,7 +139,7 @@
 
   /* ---------- mobile: xếp dọc lại ---------- */
   @media(max-width:600px){
-    .scene{width:94vw;height:680px;}
+    .scene{width:94vw;height:640px;}
     .letter{flex-direction:column;gap:12px;padding:20px;}
     .teddy-col{border-left:none;border-top:2px dashed #ffd0e0;padding-left:0;padding-top:14px;width:100%;}
     .teddy{font-size:74px;}
@@ -153,43 +153,6 @@
     <div class="hint">Chạm vào phong bì nhé… 💌</div>
 
     <div class="scene">
-      <!-- vườn hoa -->
-      <div class="garden">
-        <div class="flower">
-          <div class="stem"></div><div class="leaf"></div>
-          <div class="bloom">
-            <span class="petal-f" style="--a:0deg;--d:1.5s"></span>
-            <span class="petal-f" style="--a:72deg;--d:1.6s"></span>
-            <span class="petal-f" style="--a:144deg;--d:1.7s"></span>
-            <span class="petal-f" style="--a:216deg;--d:1.8s"></span>
-            <span class="petal-f" style="--a:288deg;--d:1.9s"></span>
-            <span class="core"></span>
-          </div>
-        </div>
-        <div class="flower mid">
-          <div class="stem"></div><div class="leaf"></div>
-          <div class="bloom">
-            <span class="petal-f" style="--a:0deg;--d:1.6s"></span>
-            <span class="petal-f" style="--a:60deg;--d:1.7s"></span>
-            <span class="petal-f" style="--a:120deg;--d:1.8s"></span>
-            <span class="petal-f" style="--a:180deg;--d:1.9s"></span>
-            <span class="petal-f" style="--a:240deg;--d:2.0s"></span>
-            <span class="petal-f" style="--a:300deg;--d:2.1s"></span>
-            <span class="core"></span>
-          </div>
-        </div>
-        <div class="flower">
-          <div class="stem"></div><div class="leaf"></div>
-          <div class="bloom">
-            <span class="petal-f" style="--a:0deg;--d:1.7s"></span>
-            <span class="petal-f" style="--a:72deg;--d:1.8s"></span>
-            <span class="petal-f" style="--a:144deg;--d:1.9s"></span>
-            <span class="petal-f" style="--a:216deg;--d:2.0s"></span>
-            <span class="petal-f" style="--a:288deg;--d:2.1s"></span>
-            <span class="core"></span>
-          </div>
-        </div>
-      </div>
 
       <!-- phong bì -->
       <div class="envelope" id="envelope">
